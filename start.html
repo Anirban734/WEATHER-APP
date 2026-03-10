@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather APP</title>
+  <link rel="stylesheet" href="style.css">
+  <!--import from google-->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+
+
+</head>
+<body>
+  
+  <main class="primary_Container">
+
+    <header class="content_box">
+      <input class="input_text" placeholder= "Search city" type="text">
+      <button class="search_icon">
+
+      <span class="material-symbols-outlined">
+        search
+      </span>
+      </button>
+    </header>
+
+    <section class="weather_info" style="display:none;">
+
+      <div class="location_date_container">
+        <div class="top_row">
+
+          <div class="location">
+
+         <span class="material-symbols-outlined">
+          location_on
+         </span>
+         <h3 class="location_pos">
+        Delhi
+         </h3>
+     </div>
+     <h5 class="current_date regular_txt">Mon,29 Dec</h5>
+      </div>
+     <div class="weather_img_txt">
+      <img src="https://cdn-icons-png.flaticon.com/512/7133/7133364.png" alt="weather icon" class="weather_image">
+      <div class="weather_update">
+           <div class="current_weather">
+
+        <h3 class="condition_text">Sunny</h3>
+      </div>
+      </div>
+      
+     </div>
+
+     <div class="fullweather">
+
+      <div class="weathercontainer">
+      <div class="contain_item">
+        <span class="material-symbols-outlined">
+       water_drop
+        </span>
+        <div class="condition_item">
+          <h5 class="value_text">Humidity</h5>
+          <h5 class="regular_txt-humidity">62 °C</h5>
+          
+        </div>
+      </div>
+     </div>
+
+     <div class="weather_container">
+      <div class="contain_item">
+        <span class="material-symbols-outlined">
+           airwave
+          </span>
+        <div class="condition_item">
+          <h5 class="value_text">Wind</h5>
+          <h5 class="regular_txt_wind">11km/h</h5>
+          
+        </div>
+      </div>
+     </div>
+
+     </div>
+    </div>
+
+        
+     <div class="forecast_display">
+
+      <div class="forecast-item">
+
+        <h5 class="forecast_date_container">
+          02 jan
+        </h5>
+        <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0OCIgaGVpZ2h0PSI0OCIgZmlsbD0ibm9uZSI+PHBhdGggZmlsbD0idXJsKCNhKSIgZD0iTTMzLjg3NiA2Ljc2YTcuOTE4IDcuOTE4IDAgMCAxIDcuMzY0IDcuMzY0IDcuOTE5IDcuOTE5IDAgMCAwIDEuOTM0IDQuNjcgNy45MTggNy45MTggMCAwIDEgMCAxMC40MTMgNy45MTkgNy45MTkgMCAwIDAtMS45MzQgNC42NyA3LjkxOSA3LjkxOSAwIDAgMS03LjM2NCA3LjM2MyA3LjkxOSA3LjkxOSAwIDAgMC00LjY3IDEuOTM0IDcuOTE4IDcuOTE4IDAgMCAxLTEwLjQxMyAwIDcuOTE5IDcuOTE5IDAgMCAwLTQuNjctMS45MzQgNy45MTggNy45MTggMCAwIDEtNy4zNjMtNy4zNjQgNy45MTkgNy45MTkgMCAwIDAtMS45MzQtNC42NyA3LjkxOCA3LjkxOCAwIDAgMSAwLTEwLjQxMiA3LjkxOSA3LjkxOSAwIDAgMCAxLjkzNC00LjY3IDcuOTE4IDcuOTE4IDAgMCAxIDcuMzY0LTcuMzY0IDcuOTE5IDcuOTE5IDAgMCAwIDQuNjctMS45MzQgNy45MTggNy45MTggMCAwIDEgMTAuNDEzIDAgNy45MTkgNy45MTkgMCAwIDAgNC42NyAxLjkzNFoiLz48ZGVmcz48cmFkaWFsR3JhZGllbnQgaWQ9ImEiIGN4PSIwIiBjeT0iMCIgcj0iMSIgZ3JhZGllbnRUcmFuc2Zvcm09Im1hdHJpeCg5Ljk5OTk4IDIxIC0yMSA5Ljk5OTk4IDE5IDE5LjUpIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHN0b3Agb2Zmc2V0PSIuMDE2IiBzdG9wLWNvbG9yPSIjRkZCQjI5Ii8+PHN0b3Agb2Zmc2V0PSIuNTMxIiBzdG9wLWNvbG9yPSIjRkNCMjI0Ii8+PHN0b3Agb2Zmc2V0PSIuOTkiIHN0b3AtY29sb3I9IiNFNDcxMDAiLz48L3JhZGlhbEdyYWRpZW50PjwvZGVmcz48L3N2Zz4=" alt="sunny" class="forecast_item_image">
+
+        <h5 class="forecast_item_temp">
+
+          23 °C
+
+        </h5>
+      </div>
+
+      <div class="forecast-item">
+
+        <h5 class="forecast_date_container">
+          03 jan
+        </h5>
+        <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0OCIgaGVpZ2h0PSI0OCIgZmlsbD0ibm9uZSI+PHBhdGggZmlsbD0idXJsKCNhKSIgZD0iTTMzLjg3NiA2Ljc2YTcuOTE4IDcuOTE4IDAgMCAxIDcuMzY0IDcuMzY0IDcuOTE5IDcuOTE5IDAgMCAwIDEuOTM0IDQuNjcgNy45MTggNy45MTggMCAwIDEgMCAxMC40MTMgNy45MTkgNy45MTkgMCAwIDAtMS45MzQgNC42NyA3LjkxOSA3LjkxOSAwIDAgMS03LjM2NCA3LjM2MyA3LjkxOSA3LjkxOSAwIDAgMC00LjY3IDEuOTM0IDcuOTE4IDcuOTE4IDAgMCAxLTEwLjQxMyAwIDcuOTE5IDcuOTE5IDAgMCAwLTQuNjctMS45MzQgNy45MTggNy45MTggMCAwIDEtNy4zNjMtNy4zNjQgNy45MTkgNy45MTkgMCAwIDAtMS45MzQtNC42NyA3LjkxOCA3LjkxOCAwIDAgMSAwLTEwLjQxMiA3LjkxOSA3LjkxOSAwIDAgMCAxLjkzNC00LjY3IDcuOTE4IDcuOTE4IDAgMCAxIDcuMzY0LTcuMzY0IDcuOTE5IDcuOTE5IDAgMCAwIDQuNjctMS45MzQgNy45MTggNy45MTggMCAwIDEgMTAuNDEzIDAgNy45MTkgNy45MTkgMCAwIDAgNC42NyAxLjkzNFoiLz48ZGVmcz48cmFkaWFsR3JhZGllbnQgaWQ9ImEiIGN4PSIwIiBjeT0iMCIgcj0iMSIgZ3JhZGllbnRUcmFuc2Zvcm09Im1hdHJpeCg5Ljk5OTk4IDIxIC0yMSA5Ljk5OTk4IDE5IDE5LjUpIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHN0b3Agb2Zmc2V0PSIuMDE2IiBzdG9wLWNvbG9yPSIjRkZCQjI5Ii8+PHN0b3Agb2Zmc2V0PSIuNTMxIiBzdG9wLWNvbG9yPSIjRkNCMjI0Ii8+PHN0b3Agb2Zmc2V0PSIuOTkiIHN0b3AtY29sb3I9IiNFNDcxMDAiLz48L3JhZGlhbEdyYWRpZW50PjwvZGVmcz48L3N2Zz4=" alt="sunny" class="forecast_item_image">
+
+        <h5 class="forecast_item_temp">
+
+          22 °C
+
+        </h5>
+      </div>
+      <div class="forecast-item">
+
+        <h5 class="forecast_date_container">
+          04 jan
+        </h5>
+        <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0OCIgaGVpZ2h0PSI0OCIgZmlsbD0ibm9uZSI+PHBhdGggZmlsbD0idXJsKCNhKSIgZD0iTTMzLjg3NiA2Ljc2YTcuOTE4IDcuOTE4IDAgMCAxIDcuMzY0IDcuMzY0IDcuOTE5IDcuOTE5IDAgMCAwIDEuOTM0IDQuNjcgNy45MTggNy45MTggMCAwIDEgMCAxMC40MTMgNy45MTkgNy45MTkgMCAwIDAtMS45MzQgNC42NyA3LjkxOSA3LjkxOSAwIDAgMS03LjM2NCA3LjM2MyA3LjkxOSA3LjkxOSAwIDAgMC00LjY3IDEuOTM0IDcuOTE4IDcuOTE4IDAgMCAxLTEwLjQxMyAwIDcuOTE5IDcuOTE5IDAgMCAwLTQuNjctMS45MzQgNy45MTggNy45MTggMCAwIDEtNy4zNjMtNy4zNjQgNy45MTkgNy45MTkgMCAwIDAtMS45MzQtNC42NyA3LjkxOCA3LjkxOCAwIDAgMSAwLTEwLjQxMiA3LjkxOSA3LjkxOSAwIDAgMCAxLjkzNC00LjY3IDcuOTE4IDcuOTE4IDAgMCAxIDcuMzY0LTcuMzY0IDcuOTE5IDcuOTE5IDAgMCAwIDQuNjctMS45MzQgNy45MTggNy45MTggMCAwIDEgMTAuNDEzIDAgNy45MTkgNy45MTkgMCAwIDAgNC42NyAxLjkzNFoiLz48ZGVmcz48cmFkaWFsR3JhZGllbnQgaWQ9ImEiIGN4PSIwIiBjeT0iMCIgcj0iMSIgZ3JhZGllbnRUcmFuc2Zvcm09Im1hdHJpeCg5Ljk5OTk4IDIxIC0yMSA5Ljk5OTk4IDE5IDE5LjUpIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHN0b3Agb2Zmc2V0PSIuMDE2IiBzdG9wLWNvbG9yPSIjRkZCQjI5Ii8+PHN0b3Agb2Zmc2V0PSIuNTMxIiBzdG9wLWNvbG9yPSIjRkNCMjI0Ii8+PHN0b3Agb2Zmc2V0PSIuOTkiIHN0b3AtY29sb3I9IiNFNDcxMDAiLz48L3JhZGlhbEdyYWRpZW50PjwvZGVmcz48L3N2Zz4=" alt="sunny" class="forecast_item_image">
+
+        <h5 class="forecast_item_temp">
+
+          23 °C
+
+        </h5>
+      </div>
+
+      <div class="forecast-item">
+
+        <h5 class="forecast_date_container">
+          05 jan
+        </h5>
+        <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0OCIgaGVpZ2h0PSI0OCIgZmlsbD0ibm9uZSI+PHBhdGggZmlsbD0idXJsKCNhKSIgZD0iTTMzLjg3NiA2Ljc2YTcuOTE4IDcuOTE4IDAgMCAxIDcuMzY0IDcuMzY0IDcuOTE5IDcuOTE5IDAgMCAwIDEuOTM0IDQuNjcgNy45MTggNy45MTggMCAwIDEgMCAxMC40MTMgNy45MTkgNy45MTkgMCAwIDAtMS45MzQgNC42NyA3LjkxOSA3LjkxOSAwIDAgMS03LjM2NCA3LjM2MyA3LjkxOSA3LjkxOSAwIDAgMC00LjY3IDEuOTM0IDcuOTE4IDcuOTE4IDAgMCAxLTEwLjQxMyAwIDcuOTE5IDcuOTE5IDAgMCAwLTQuNjctMS45MzQgNy45MTggNy45MTggMCAwIDEtNy4zNjMtNy4zNjQgNy45MTkgNy45MTkgMCAwIDAtMS45MzQtNC42NyA3LjkxOCA3LjkxOCAwIDAgMSAwLTEwLjQxMiA3LjkxOSA3LjkxOSAwIDAgMCAxLjkzNC00LjY3IDcuOTE4IDcuOTE4IDAgMCAxIDcuMzY0LTcuMzY0IDcuOTE5IDcuOTE5IDAgMCAwIDQuNjctMS45MzQgNy45MTggNy45MTggMCAwIDEgMTAuNDEzIDAgNy45MTkgNy45MTkgMCAwIDAgNC42NyAxLjkzNFoiLz48ZGVmcz48cmFkaWFsR3JhZGllbnQgaWQ9ImEiIGN4PSIwIiBjeT0iMCIgcj0iMSIgZ3JhZGllbnRUcmFuc2Zvcm09Im1hdHJpeCg5Ljk5OTk4IDIxIC0yMSA5Ljk5OTk4IDE5IDE5LjUpIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHN0b3Agb2Zmc2V0PSIuMDE2IiBzdG9wLWNvbG9yPSIjRkZCQjI5Ii8+PHN0b3Agb2Zmc2V0PSIuNTMxIiBzdG9wLWNvbG9yPSIjRkNCMjI0Ii8+PHN0b3Agb2Zmc2V0PSIuOTkiIHN0b3AtY29sb3I9IiNFNDcxMDAiLz48L3JhZGlhbEdyYWRpZW50PjwvZGVmcz48L3N2Zz4=" alt="sunny" class="forecast_item_image">
+
+        <h5 class="forecast_item_temp">
+
+          22 °C
+
+        </h5>
+      </div>
+      <div class="forecast-item">
+
+        <h5 class="forecast_date_container">
+          06 jan
+        </h5>
+        <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0OCIgaGVpZ2h0PSI0OCIgZmlsbD0ibm9uZSI+PHBhdGggZmlsbD0idXJsKCNhKSIgZD0iTTMzLjg3NiA2Ljc2YTcuOTE4IDcuOTE4IDAgMCAxIDcuMzY0IDcuMzY0IDcuOTE5IDcuOTE5IDAgMCAwIDEuOTM0IDQuNjcgNy45MTggNy45MTggMCAwIDEgMCAxMC40MTMgNy45MTkgNy45MTkgMCAwIDAtMS45MzQgNC42NyA3LjkxOSA3LjkxOSAwIDAgMS03LjM2NCA3LjM2MyA3LjkxOSA3LjkxOSAwIDAgMC00LjY3IDEuOTM0IDcuOTE4IDcuOTE4IDAgMCAxLTEwLjQxMyAwIDcuOTE5IDcuOTE5IDAgMCAwLTQuNjctMS45MzQgNy45MTggNy45MTggMCAwIDEtNy4zNjMtNy4zNjQgNy45MTkgNy45MTkgMCAwIDAtMS45MzQtNC42NyA3LjkxOCA3LjkxOCAwIDAgMSAwLTEwLjQxMiA3LjkxOSA3LjkxOSAwIDAgMCAxLjkzNC00LjY3IDcuOTE4IDcuOTE4IDAgMCAxIDcuMzY0LTcuMzY0IDcuOTE5IDcuOTE5IDAgMCAwIDQuNjctMS45MzQgNy45MTggNy45MTggMCAwIDEgMTAuNDEzIDAgNy45MTkgNy45MTkgMCAwIDAgNC42NyAxLjkzNFoiLz48ZGVmcz48cmFkaWFsR3JhZGllbnQgaWQ9ImEiIGN4PSIwIiBjeT0iMCIgcj0iMSIgZ3JhZGllbnRUcmFuc2Zvcm09Im1hdHJpeCg5Ljk5OTk4IDIxIC0yMSA5Ljk5OTk4IDE5IDE5LjUpIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHN0b3Agb2Zmc2V0PSIuMDE2IiBzdG9wLWNvbG9yPSIjRkZCQjI5Ii8+PHN0b3Agb2Zmc2V0PSIuNTMxIiBzdG9wLWNvbG9yPSIjRkNCMjI0Ii8+PHN0b3Agb2Zmc2V0PSIuOTkiIHN0b3AtY29sb3I9IiNFNDcxMDAiLz48L3JhZGlhbEdyYWRpZW50PjwvZGVmcz48L3N2Zz4=" alt="sunny" class="forecast_item_image">
+
+        <h5 class="forecast_item_temp">
+
+          21 °C
+
+        </h5>
+      </div>
+     </div>
+      
+    </section>
+
+    <section class="search_city_message">
+
+      <img src="https://img.freepik.com/free-vector/process-optimization-online-service-platform-idea-business-improvement-effective-entrepreneurship-organization-mobile-application-flat-vector-illustration_613284-2433.jpg?semt=ais_hybrid&w=740&q=80" alt="">
+
+      <div class="menu_bar">
+        <h1>Search City</h1>
+        <h4 class="text">Find out the weather condition of the city
+
+        </h4>
+      </div>
+    </section>
+ <section class="not_found_message" style="display:none;">
+
+      <img src="https://img.freepik.com/premium-vector/file-folder-mascot-character-design-vector_166742-4413.jpg?semt=ais_hybrid&w=740&q=80" >
+      <div class="menu_bar">
+        <h1>Not Found</h1>
+        <h4 class="text">Find out the weather condition of the city
+
+        </h4>
+      </div>
+    </section>
+  </main>
+  <script src="weather.js"></script>
+</body>
+</html>
